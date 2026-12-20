@@ -1,4 +1,4 @@
-RecordCount: 971
+RecordCount: 1309
 
 console socm_title_screen false
 console reset_campaign
@@ -10,40 +10,42 @@ console load Xaphan/0/0-Prologue
   69
 
 #lvl_A-00
-   4,R
+   5,R
   11,R,J
-  10,R
-   1,J
-  12,R,J
-  10,R
-   1,R,J
-  14,R
-   1,R,J
-  14,R
-#    1,S
-#    1,D,J
-#   34
-Repeat, 4
-   1,R,J
-  14,R
-EndRepeat
-   7,R,D
+   9,R
+   3,J
+   8,R,J
+   2,R
+   1
+   4,R
 Repeat, 2
    1,R,J
   14,R
 EndRepeat
    1,R,J
-   4,R
-  85
-
-#lvl_A-01
-  10,R
-Repeat, 35
+   3,R
+#  1,S
+#  1,D,J
+# 34
+  11,R
+Repeat, 3
    1,R,J
   14,R
 EndRepeat
    1,R,J
+  21,R,D
+   1,R,J
   14,R
+   1,R,J
+   9,R
+  85
+
+#lvl_A-01
+   5,R
+Repeat, 36
+   1,R,J
+  14,R
+EndRepeat
   11,R,J
    7,R
   11,R,J
@@ -114,31 +116,34 @@ EndRepeat
   85
 
 #lvl_A-04
-  33,L,D
+   5,D
+  18,L,D
+   1,D
+   9,L,D
    1,L,J
   18,L
    1,L,J
-  14,L
-   4,L,J
-  13,L
+   5,L
+   1
+   8,L
+   3,L,J
+  12,L
    3,L,J
   11,L
   10,L,J
   14,L
    1,J
   11,L,J
-  10,L
+   1
+   9,L
    1,L,J
   14,L
    1,L,J
   18,L,D
   11,L,J
-   5,L
-   1,L,J
-  10,L
+  16,L
    7,L,J
-  22,L
-   2,L
+  24,L
   30,L,J
    9,L
    1,L,J
@@ -164,15 +169,17 @@ EndRepeat
 #   31,R,D
 #    4,L
 #    8,L,D
-#Invoke, Player.MoveH, -0.3
-#    1,L
-#    3,D
-#    1,L,D
-#    2,L,J
+#Set, Player.Speed.X, -90
+#    5,L,D
+#    1,L,J
 #    5,L
-#   99,L,J
-#   99,L
+#   10,L,J
+#    1,L
+#    1
+#   17,L
+# .14 off :'(
 ###
+
   39,R
    5,R,J
   16,R,D
@@ -206,17 +213,19 @@ EndRepeat
   11,L,J
   19,L
   11,L,J
-  24,L
-  12,L
+  36,L
    6,L,J
    3,L
-  46,L,D
+  42,L,D
+   2,L
+   1,L,D
+   1,L
    1,L,J
   19,L
    1,L,J
-  17,L,D
+  16,L
    1,L,J
-   5,L
+   6,L
   85
 
 #lvl_A-07
@@ -286,22 +295,26 @@ EndRepeat
    1,L,J
   14,L
    1,L,J
-  56,L,D
-   8,L,J
-  48,R,D
+  22,L,D
+   1,D
+   1,L,D
+   2,R
+   1,R,D
+  44,R
    1,R,J
   14,R
    1,R,J
-  52,R,D
-  10,L,D
-   6,L
-  22,L,J
-   6,L
+  56,R,D
+   9,L,D
+# ground friction for turnaround
+   5,L
+  11,L,J
+  18,L
    1,L,J
   14,L
    2,L,J
    7,L
-   2,L,J
+   1,L
    7,L
 ###
 #   10,L,J
@@ -314,35 +327,37 @@ EndRepeat
 #   99,L,J
 ###
    2,L,J
-   7,L
+   8,L
    1,L,J
    5,L
    1,L,J
    9,L
-  22,R
-  32,L
-   3,L,J
-  11,L
-   3,L,J
-   2,L
+   5,R
+  10,R,D
+   6,R
+  28,L
+   2,L,J
+   7,L
+   5,L,J
+   4,L
   88
 
 #lvl_A-09
-   4,L
+   1,L
    1,L,J
-   3,L
-  15,L,D
-  36,L,D
+  13,L
+   8,L,D
+  35,L,D
    9,L,J
-  23,L
-   2,L
-  13,L,J
+  26,L
+  12,L,J
+   1,L
   18,L,D
    4,D
-  21,L,D
-   1,D
+  20,L,D
+   2,D
    2,L,D
    5,L,J
   23,L,D
 
-MidwayChapterTime: 1:10.363(4139)
+MidwayChapterTime: 1:09.496(4088)
