@@ -1,0 +1,100 @@
+RecordCount: 211
+
+console load Xaphan/0/1-AncientRuins
+   1
+console socm_title_screen false
+console reset_campaign
+
+Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Upgrade_DashBoots
+Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Can_Open_Map
+Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Chapter_0_Complete
+Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Upgrade_PowerGrip
+
+console load Xaphan/0/1-AncientRuins 1256.72813105583 56
+   1
+
+
+#Start
+  36
+
+#lvl_B-U0
+   4,R,Z
+   4,R,J
+  85
+
+#lvl_B-10
+  16,R,D
+   7,R
+  14,R,Z
+
+   1,R,J
+   6,R
+  10,L,X
+  12,R,J
+   5,R
+   3,R,J
+  19,R,D
+   1,D
+  15,R,U,Z
+   1,R,J
+  20,R,K
+   1,J
+  15,R,X
+
+  20,L,D
+   5,L,D
+   3
+   2,D
+   1,L
+   6,L,Z
+   1,R,J
+   6,R
+# bhop over looks barely impossible
+   8,R,J
+   3,J
+   2,R,J
+   1,K
+  12,R,J
+   5,R
+  10,R,J
+  10,R,D
+  11,D
+   4,R,Z
+   1,R,J
+   6,R
+   1,R,J
+   5,J
+  15,R,U,X
+   7
+  85
+
+#lvl_B-09
+  14,R,D,X
+  20,R,J
+   1,R
+  12,R,Z
+   1,R,J
+   6,R
+   4,R,D
+   1,R,D,J
+   4,R
+   3,R,J
+  15,U,X
+  14,J
+  85
+
+#lvl_B-W1
+
+   1,L,K
+  10,L
+  15,U,X
+  10,R
+   7,R,J
+   2,R
+  15,U,X
+  10,R
+
+1000
+
+
+MidwayChapterTime: 0:02.074(122)
