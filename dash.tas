@@ -1,6 +1,6 @@
 RecordCount: 913
 
-console socm_title_screen true
+console socm_title_screen false
 console reset_campaign
 
 console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
