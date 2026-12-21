@@ -1,6 +1,6 @@
-RecordCount: 913
+RecordCount: 1732
 
-console socm_title_screen false
+console socm_title_screen true
 console reset_campaign
 
 console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
@@ -37,7 +37,6 @@ console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
 #DASH
   60
   31,O
-
    8,L
    2,L,D
    4,R,Z
@@ -60,27 +59,31 @@ console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
    6,L,Z
    1,R,J
    3,R
-   1
-   2,R,D,J
-   8,R
-   9,R,J
+   1,J
+   2,R,D,K
+   7,R
+  10,R,J
   15,R,D,X
-   4,R
+   4,R,D
    6,R,J
    7,R
    8,R,J
   15,R,D,X
    2,R,J
    9,R
+
    4,R,J
-  12,R
-   1,R,D,J
+   5,R
+   1,R,J
+   7,R
    3,R,J
   85
 
 #lvl_A-08
    6,R,J
-  14,R
+   5,R
+   1,R,J
+   8,R
   12,R,D,J
   15,R
   15,U,X
@@ -118,6 +121,7 @@ console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
    1,R,J
    1,R,J
    4,R
+
    6,R,D,X
    1,R,J
    2,R
@@ -148,7 +152,6 @@ console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
    3,R,J
   85
 
-
 #lvl_A-06
    3,R,J
    7,R
@@ -158,7 +161,6 @@ console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
   15,R,D,X
    2,R
    6,R,J
-
   15,R,U,X
    3,R
   85
@@ -166,26 +168,23 @@ console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
 #lvl_A-05
   13,R,D,X
    1,R,J
-   7,R
-   7,R,J
+   4,R
+   1,R,J
+   2,R
+   6,R,J
+   1,R
   14,R,Z
    7,R,J
   15,U,X
-   6,R
-   4
-   3,J
-  10,R,X
-  11,L,J
-   1,L
-  10,L,X
-   1,R,J
    4,R
-  15,U,X
-   5,L
    3
-   1,L
-   1
-   1,L
+   1,R
+   6,L
+  15,L,U,X
+   9,L
+   3,R,J
+  15,U,X
+  10,L
    6,R,D,X
    1,L,J
    6,L
@@ -193,13 +192,14 @@ console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
   13,L,D,X
    5,L,J
    3,J
-   4
+   3
+   1,L,J
    1,R,K
    6,L,K
   10,L,X
-   4,R,J
-   9,J
-  17,U,X
+   1,R,J
+  12,J
+  16,U,X
   88
 
 #lvl_A-04
@@ -208,46 +208,54 @@ console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
   10,R
    2,R,J
    1,R
-  14,R,Z
+   9,R,Z
    1,R,J
-   9,R,D,X
+   1,R
+   5,R
+   5,R,D,X
    1,R,J
    7,R
+   1,R,J
+   5,R
    2,R,J
-   8,R
+   1,R
   12,R,J
   15,R,D,X
-   1,R,J
-  24,R,D,X
+   2,R,J
+  25,R,D,X
    6,R,J
    7,R
-  12,R,J
-  15,R,D,X
-   6,R,J
+   7,R,J
    5,R
+   2,R,J
+   2,R
    1,R,J
-   5,R
-  15,U,X
   10,R
-   5,L,D,X
+  11,R,J
+   2,R
+  15,R,U,X
+   9,R
+   5,L,Z
    1,R,J
    6,R
    1,R,J
-   1,R
+   2,R
   15,R,D,X
-   1,R
    1,R,J
    2,R
   88
 
 #lvl_A-10
-  17,R,D
-   3,R
+  20,R
   14,R,Z
-   8,R,J
-   1,J
-   1
-  60,L,D
+   9,R,J
+   1,R
+   1,R,J
+   7,R
+  15,D,X
+   7,R,D
+   8,L,D
+  22,L,D
   14,L,Z
    1,L,J
    6,L
@@ -259,13 +267,13 @@ console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
    3
    4,R,Z
    1,R,J
-  20,D
-   4,R,D
+  16,D
+   7,R,D
   14,L,D,X
    1,L,J
-  15,L,D,C
-   4,D
-  34,R,D
+  15,L,D,X
+  31,D
+   7,R,D
    5,D
    4,R,Z
    4,R,J
@@ -320,6 +328,6 @@ console load Xaphan/0/0-Prologue -1016.78661346436 1384 -90 0
    1,N
   32
 
-MidwayChapterTime: 0:48.280(2840)
+MidwayChapterTime: 0:48.008(2824)
 # first frame of movement
   67
