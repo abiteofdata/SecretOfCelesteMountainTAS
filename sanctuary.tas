@@ -1,4 +1,4 @@
-RecordCount: 896
+RecordCount: 900
 
 console load Xaphan/0/1-AncientRuins
    1
@@ -8,6 +8,7 @@ console reset_campaign
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Upgrade_DashBoots
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Can_Open_Map
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Chapter_0_Complete
+#Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Upgrade_PowerGrip
 
 console load Xaphan/0/1-AncientRuins
    1
@@ -295,8 +296,4 @@ console load Xaphan/0/1-AncientRuins
   13,U,X
    9,R,J
   15,R
-   4,R,Z
-   1,R,J
-   4,R
-  85
-MidwayChapterTime: 0:52.190(3070)
+MidwayChapterTime: 0:50.643(2979)
