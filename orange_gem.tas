@@ -14,7 +14,6 @@ console load Xaphan/0/1-AncientRuins 1256.72813105583 56
    1
 
 #Start
-StartRecording
   36
 
 #lvl_B-U0
@@ -373,8 +372,8 @@ StartRecording
    5,R
    2,R,J
    1,R
+## go to the left next
 
 
 MidwayChapterTime: 0:51.306(3018)
    1
-StopRecording
