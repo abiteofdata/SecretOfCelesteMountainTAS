@@ -1,4 +1,4 @@
-RecordCount: 515
+RecordCount: 1454
 
 console load Xaphan/0/1-AncientRuins
    1
@@ -14,6 +14,7 @@ console load Xaphan/0/1-AncientRuins 1256.72813105583 56
    1
 
 #Start
+StartRecording
   36
 
 #lvl_B-U0
@@ -25,7 +26,6 @@ console load Xaphan/0/1-AncientRuins 1256.72813105583 56
   16,R,D
    7,R
   14,R,Z
-
    1,R,J
    6,R
   10,L,X
@@ -39,47 +39,46 @@ console load Xaphan/0/1-AncientRuins 1256.72813105583 56
   20,R,K
    1,J
   15,R,X
-
-  20,L,D
-   5,L,D
+   1,R
+  24,D
    3
    2,D
    1,L
-   6,L,Z
+   9,L,D,X
    1,R,J
-   6,R
-# bhop over looks barely impossible
-   8,R,J
-   3,J
-   2,R,J
-   1,K
+   4,R
   12,R,J
    5,R
-  10,R,J
-  10,R,D
-  11,D
-   4,R,Z
-   1,R,J
-   6,R
-   1,R,J
-   5,J
-  15,R,U,X
-   7
+   5,R,J
+   1,R
+   3
+  15,R,D,X
+   1,R,D
+   4,R,J
+   3,R
+  15,R,U,Z
+   3,R
+   4
   85
 
 #lvl_B-09
   14,R,D,X
-  20,R,J
+  12,R,J
    1,R
-  12,R,Z
+   3,R,J
+   3,R
+  14,R,Z
    1,R,J
    6,R
    4,R,D
    1,R,D,J
    4,R
-   3,R,J
-  15,U,X
-  14,J
+   2,R,J
+  14,U,X
+  10,R,J
+   2,J
+   3,L,J
+   1,L
   85
 
 #lvl_B-W1
@@ -98,14 +97,15 @@ console load Xaphan/0/1-AncientRuins 1256.72813105583 56
 
 #lvl_B-08
    2,R
-   6,R,J
-  13,R,D
-  17,L,D
-   1,L
+   5,R,J
+   5,R
+   2,R,J
+   7,R,D
+  16,L,D
+   4,L
    1,L,D
    1,L
-   2,R
-   8,L,Z
+   8,L,D,X
    1,R,J
    6,R
    3,R,J
@@ -176,15 +176,205 @@ console load Xaphan/0/1-AncientRuins 1256.72813105583 56
   15,R,U,Z
   15,R,U,X
    9,R
-   4,R,Z
-   8,R,J
-   4,R
+   4,R,X
    1,R,J
-   2,R
+   5,R
+   1,R,J
+   1,R
+   1,R,J
+   1,R
+   1,R,J
+   4,Z
+   2,R,J
+   1,R
   85
 
-#lvl_B-16
+#l_B-16
+   5
+   1,J
+  13,D
+   3,L,D
+  13,R,D
+   2,D
+   1,R,D
+  16,R,U,Z
+  15,U,C
+   1,L
+  12,R,J
+  11,R,D
+   5,R,J
+  30,R,D
+   8,R
+  18,R,U,Z
+   8,U,X
+   3,R,J
+  11,R
+   4,Z
+   4,R,J
+   2,J
+   1
+  85
+
+#lvl_B-17
+   9,D
+   1
+  12,D
+   1,R,D
+   3,D
+  18,R,X
+   1,R,G
+
+  28,G
+   1,J
+   3,R,J
+  14,R,X
+   1,L,J
+   9,J
+  15,U,X
+  27,R,D
+  12,D
+   8,L,X
+   5
+   6,R,J
+  15,R,U,X
+  11,R
+  23,L,D
+   3,D
+   1,L,D
+  10,R,Z
+   4,R,J
    5,R
+  15,U,X
+   1
+   3,L
+   4,R
+   1
+   1,R
+   1,L,G
+   2,R
+   8
+   7,L
+   1
+   1,L
+   1,G
+   1
+   1,G
+   1
+   1,J
+   1,R,J
+   1,J
+   1,R,J
+  15,R,U,X
+  17,R,D
+  17,L,G
+  12,J
+   1
+  15,R
+   1,D
+  12,R,J
+   5,R
+  10,R,J
+  35,R,G
+   1,L,J
+  12,L,K
+   3,L
+  18,L,U,X
+   6,L
+  15,L,D,X
+   5,L,G
+  12,R,J
+   5
+  10,J
+   9
+   1,J
+  10,R,K
+# couldn't find a way to get this frame
+   9,R
+   2,R,J
+  11,R
+  14,R,Z
+   1,R,J
+   2
+   5,R,D,X
+  85
+
+#lvl_B-18
+   5,R
+   1,R,J
+   9,R
+   3
+  15,L,D,X
+   5
+  12,R,Z
+   8,R,J
+   1,J
+  12,R
+   1,R,J
+  10,R,X
+  11,R,J
+   1,J
+   4
+  21,L,U,X
+# ????
+   1
+  15,U,C
+   1,R
+   3
+  18,R,Z
+   4,R,V
+   1,R,J
+   5,R
+  85
+
+#lvl_B-19
+   1,R
+  11,R,J
+   1,R
+   4,L
+   4,L,J
+  37,L
+   1,L,D
+   1,L
+   3,L,D
+   1,L,J
+  12,L,K
+  21,L,D
+  30,R,D
+   2
+  12,R,Z
+   1,R,J
+   9,D
+   1,R,D
+   1,D
+  18,R,D
+   4,R
+   1,R,D
+  15,R,U,Z
+  25,R
+  15,U,X
+   1
+   1,L
+  15,L,J
+  14,L,G
+  28,G
+   1,J
+  12,K
+   4
+  11,R
+  37,G
+   1,J
+  12,K
+   3
+  11,L
+  32,G
+  12,U,X
+   8,J
+   9
+   5,R
+   2,R,J
+   1,R
 
 
-MidwayChapterTime: 0:25.772(1516)
+MidwayChapterTime: 0:51.306(3018)
+   1
+StopRecording
