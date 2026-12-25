@@ -1,10 +1,11 @@
-RecordCount: 900
+RecordCount: 1305
 
 console load Xaphan/0/1-AncientRuins
    1
 console socm_title_screen false
 console reset_campaign
 
+Set, XaphanModuleSettings.AutoSkipCutscenes, true
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Upgrade_DashBoots
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Can_Open_Map
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Chapter_0_Complete
@@ -61,24 +62,34 @@ console load Xaphan/0/1-AncientRuins
   19,R,U,X
    1,R
   15,U,C
-  30,R,D
-   9,D
+  23,R,D
+   8,D
+   1,L,D
+   1,R,D
    3,L,D
+   5,R,D
+   3,D
+   1,R,D
    1,D
-  11,L,D
+   8
    4,L,Z
-   8,L,J
+   7,L,J
    4,L
-   5,L,D,X
+  10,L,Z
    1,L,J
-  20,L,D
-  12,D
-  18,R,Z
-  35,R
-  18,R,U,Z
-  14,R
-  15,R,C
-  17,R
+  23,L,D
+  15,R,D,X
+   5,D
+  15,R,X
+   6
+   1,R
+   4
+   3,R
+   6,R,D
+  15,R,X
+   4,R
+  15,R,X
+   9,R
    4,R,Z
    1,R,J
    5,R
@@ -109,6 +120,19 @@ console load Xaphan/0/1-AncientRuins
 
 #lvl_B-07
    3,R
+## -13f on spring hit but too low
+#    1,R,D,J
+#    9,R,D,X
+#    4,R,J
+#   15,R
+#    1
+#    2,R
+#    8
+#    8,L,J
+#   16,L
+#   15,R,X
+#    8
+##
    1,R,J
    9,R,D,X
    4,R,J
@@ -139,9 +163,7 @@ console load Xaphan/0/1-AncientRuins
   15,R,D,X
    1,R
    1,R,J
-   5,R
-   3,R
-   0,R
+   8,R
   13,R,Z
    1,R,J
    1,R
@@ -204,13 +226,21 @@ console load Xaphan/0/1-AncientRuins
   85
 
 #lvl_B-W1
-   6,L
-   4
-  15,D,X
-   3,D
-   6,L,D
-   4,L
+## -15f no warp point
+#    6,L
+#    4
+#   15,D,X
+#    3,D
+#    6,L,D
+#    4,L
+#   15,R,D,X
+##
+  13,L
+  15,L,D
+  11,L,Z
+   4,R,J
   15,R,D,X
+  10,D
    5,L,D,C
   85
 
@@ -239,11 +269,12 @@ console load Xaphan/0/1-AncientRuins
   15,L,U,X
   22,L
    7,L,D
-  10,L,Z
-   8,L,J
-   5,L
+   4,L,Z
+  10,L,J
+   8,L
   15,D,X
-  18
+   3,L
+  15
    1,R,J
    4,J
    6,L,J
@@ -296,4 +327,4 @@ console load Xaphan/0/1-AncientRuins
   13,U,X
    9,R,J
   15,R
-MidwayChapterTime: 0:50.643(2979)
+MidwayChapterTime: 0:50.575(2975)
