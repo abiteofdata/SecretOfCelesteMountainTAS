@@ -1,0 +1,261 @@
+RecordCount: 538
+
+console load Xaphan/0/1-AncientRuins
+   1
+
+console socm_title_screen false
+console reset_campaign
+
+Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Upgrade_DashBoots
+Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Can_Open_Map
+Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Chapter_0_Complete
+Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Upgrade_PowerGrip
+
+
+console load Xaphan/0/1-AncientRuins 7840 -768
+   1
+  36
+   1,N
+  99
+
+#Start
+ 158
+   1,R,J
+  11,R,D,X
+  12,R,J
+   2,R
+  12,R,X
+   2,R,J
+   1
+   5,R,Z
+   2,R,J
+   2,R
+   1,R,J
+  88
+
+#lvl_G-02
+   1,R
+   5,D
+  11,R,D
+   1,D
+  15,R,D
+  23,R,D,X
+  15,R,Z
+  47,D
+   7,L,D
+   1,D
+   1,L,D
+   1,D
+  15,L,U,X
+   9,L
+   4
+   7,R,J
+  15,L,D,C
+   3
+   3,L
+  15,L,Z
+  15,D
+  14,L,D
+  17,D
+# didn't time going around
+StunPause
+  16,D
+EndStunPause
+   4,D
+  32,R,D
+  85
+
+#lvl_G-04
+  10,R,D
+  24,R,Z
+  25,R,X
+  15,R,C
+  22,D
+   6,L,D
+  38,R,D
+   2
+  15,R,D,X
+   3,R
+  15,U,X
+   1,L
+   2
+   1,R
+  15,R,J
+   1,R
+  29,R,X
+  39,R,C
+   2,G
+  13,L
+  16,R
+  15,R,Z
+  22,R,C
+  18,U,X
+  34,R,U,C
+  25,D,X
+  23,R,C
+   4,R,Z
+   1,R,J
+   5,R
+  85
+
+#lvl_G-05
+   2,R
+  12,R,J
+   2,R
+   3
+   2,J
+  23,L,U,X
+  37,R,C
+  18,R,X
+  11,R,D
+  30,L,D
+  12,R,D
+   6,D
+   7
+  15,R,Z
+  14,R
+   6,R,D
+   4,R,Z
+   1,R,J
+   1,R
+  85
+
+#lvl_G-19
+   6,R
+   1,R,J
+  12,R
+   1
+  11,R,X
+  12,R,J
+   5,R
+   8,R,J
+   4,R
+  23,R,X
+   4,Z
+   1,R,J
+   4,R
+  85
+
+#lvl_G-17
+   3,R
+  12,R,D,J
+   1,R
+   4
+   2,J
+  10,U,X
+  39,R,C
+   2,G
+  18,L,U,X
+  17
+  15,L,D,C
+  18,L,X
+  75,R,C
+   7
+  15,U,X
+  10,J
+  85
+
+#lvl_G-18
+   8,R
+   3
+   5,L,Z
+   8,R,J
+   4,R
+   8,R,J
+   5,R
+   5,R,J
+  16,R,Z
+  22,R,V
+  19,U,X
+  15,R,C
+  11,R
+   2
+   4,R,J
+  29,R
+   4,R,D
+   3,D
+   4,R,Z
+   1,R,J
+   1
+   5,R
+   8,R,J
+   4,J
+   2
+  15,U,X
+  27,R,C
+   1,J
+  23,R,D
+   1,L,D
+   9,L
+   1,G
+   1,L
+   1,G
+   1,L
+   2,L,J
+  10,L
+   3
+  18,R,X
+  14,R,Z
+   8,R,J
+   1,R
+   2,R,J
+  10,R
+   1
+  14,R,U,X
+   1,J
+  12,R,K
+  12,U,X
+  40,L,C
+  15,R,X
+  22,D
+   9,R,D
+  16,R,Z
+  12,R,J
+   5,R
+   4,R,J
+   1,R
+   1,R,J
+  11,R
+   1,R,J
+  18,R
+   4,R,D
+   1,R
+   4,R,Z
+   1,R,J
+   6,R
+  85
+
+#lvl_G-U0
+  12,R,J
+  12,L,K
+   5,L
+   2,L,J
+   3,J
+  12,R,K
+   5,R
+  15,R,X
+  20,R,D
+   4,D
+   4
+   1,D
+  10,R,X
+   8,R,J
+  14,R,Z
+   1,L,J
+# Climbjump
+  59
+   1,J
+  30
+   1,L,J
+   1,J
+   2,L,J
+   2,L
+   2,L,J
+   4,L
+  14,L,U,Z
+   3,L,J,G
+   6,L
+   2,L,J
+  26,L,D
+
+MidwayChapterTime: 0:49.572(2916)
