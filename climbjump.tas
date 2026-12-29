@@ -1,6 +1,6 @@
 RecordCount: 1131
 
-console load Xaphan/0/1-AncientRuins
+console load Xaphan/0/2-ForgottenAbyss
    1
 
 console socm_title_screen false
@@ -11,15 +11,11 @@ Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Can_Open_Map
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Chapter_0_Complete
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Upgrade_PowerGrip
 
-
-console load Xaphan/0/1-AncientRuins 7840 -768
+console load Xaphan/0/2-ForgottenAbyss
    1
-  36
-   1,N
-  99
 
 #Start
- 158
+ 157
    1,R,J
   11,R,D,X
   12,R,J
@@ -441,4 +437,4 @@ EndStunPause
 ## go either left or right both work
 
 
-MidwayChapterTime: 1:25.340(5020)
+MidwayChapterTime: 1:23.640(4920)
