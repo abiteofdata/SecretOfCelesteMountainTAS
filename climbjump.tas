@@ -1,4 +1,4 @@
-RecordCount: 629
+RecordCount: 1131
 
 console load Xaphan/0/1-AncientRuins
    1
@@ -98,7 +98,7 @@ EndStunPause
    5,R
   85
 
-#lvl_G-05
+#lvl_G-05 (0)
    2,R
   12,R,J
    2,R
@@ -120,7 +120,7 @@ EndStunPause
    1,R
   85
 
-#lvl_G-19
+#lvl_G-19 (0)
    6,R
    1,R,J
   12,R
@@ -136,7 +136,7 @@ EndStunPause
    4,R
   85
 
-#lvl_G-17
+#lvl_G-17 (0)
    3,R
   12,R,D,J
    1,R
@@ -155,7 +155,7 @@ EndStunPause
   10,J
   85
 
-#lvl_G-18
+#lvl_G-18 (0)
    8,R
    3
    5,L,Z
@@ -183,21 +183,25 @@ EndStunPause
    2
   15,U,X
   27,R,C
-  15
-   2,L
-  14,R,D
+   2,G
+   4,L
+  18,R,D
   14,R,D,X
-  10,R,J
+   9,R,J
   12,R
   14,R,U,Z
-   1,R
-  15,R,J
+   4,R,J
+  12,R,K
    5,R
-  10,R,K
-   2,R
+   4,R,J
+   1,R
+   3,R,J
+   4,R
   15,R,Z
-  22,R,D
-   6,R,X
+  11,R,D
+   1,D
+  10,R,D
+   5,R,X
   85
 
 #lvl_G-U0
@@ -234,5 +238,207 @@ EndStunPause
    6,L
    2,L,J
   26,L,D
+   4,L,Z
+   1,L,J
+  85
 
-MidwayChapterTime: 0:47.226(2778)
+#lvl_G-18 (1)
+   2,L
+   2
+   1,J
+   2
+   7,L,J
+   2,L
+   3,L,J,G
+   4,L,K,G
+   5,L
+  15,L,D,X
+  10,L
+  15,L,U,X
+  22,L
+   1,L,D
+   1,L
+   4,L,D
+   2,L,J,G
+   7,L
+   8,R,D,X
+   1,L,J
+   3,L
+   1,L,J
+   3,L
+   5,L,D
+   1,L,J
+   6,L
+   3,L,J
+   1,L
+   1,L,J
+   2,L
+   1,L,G
+   3,R,D
+   1,R
+   4
+   1,J
+   5,L,Z
+   5,L,J,G
+   5,L
+  10,L,J
+   4,L
+   3
+  10,L,X
+  12,L,J
+   1,L
+  14,L,U,X
+   1,L,J,G
+   5,L
+   2,L,J
+   6,L,D
+  13,D
+  35,L,U,X
+  18,L,C
+   1,L
+  33,L,D,X
+   1,L
+   3,L,J
+  14,L,D,X
+   1,R,J
+  12,D,C
+  85
+
+#lvl_G-17 (1)
+   4,D
+  17,L,D
+   1,L
+   1,L,J,G
+   1,L,K,G
+   7,L
+   1,L,J
+  16,L,U,Z
+  28,L,D,X
+  10,U,C
+  10,L,J
+   5,L
+  15,L,D,X
+  17,L,C
+  18,R,D,X
+   1,L,J
+   2,L,K
+  15,L,Z
+  21,L
+   4,L,Z
+   1,L,J
+   3,L
+   1,L,K,G
+   6,L
+  85
+
+#lvl_G-19 (1)
+   3,L
+  12,L,J
+   4,L
+  15,L,D,X
+   4,L,D
+  12,L,J
+  12,L,D,X
+   3,L,J
+   7,L,U,X
+  85
+
+#lvl_G-05 (1)
+   8,L
+   9,U,X
+  32,L,C
+
+   1
+  15,D,X
+   1,D
+   2,L,D
+   8,R,D
+   1,R
+   1
+   1,R
+   1
+  15,U,X
+  37,D
+   2
+   8,R
+   2
+   1,D
+   5,R,Z
+  44,L,D
+  11,D
+  13,R,D
+  25,R,Z
+   2
+   1,R
+   1
+  15,R,V
+  23,R,D
+  11,L,D
+  12,L
+   1,L,D
+   6,L
+  18,L,Z
+   3
+   1,L
+   7,R,D,X
+   1,L,J
+   6,L
+   5,L,J
+   1,L
+  15,L,D,X
+   3,L,D
+   2,L,J
+  85
+
+#lvl_G-08
+  10,L,J
+   7,L
+  14,L,U,Z
+   1,J,G
+   6
+   1,J
+   1,L
+  13
+  38,L
+  20,L,Z
+  15,L,D,X
+  15,L,U,C
+  16,D,X
+  20,L,C
+   6,L
+  15,L,Z
+   9,L,D
+  12,D
+   8,R,D
+  85
+
+#lvl_G-09
+  29,R,D,X
+   1,R,J
+  26,R,D
+   7,D
+   1,R,D
+  15,D
+StunPause
+  18,D
+EndStunPause
+  15,D
+   7,L,D
+   1,D
+  10,L
+StunPause
+   2,L
+  18,L,D
+  12,D
+EndStunPause
+  13,R,D
+   2,D
+StunPause
+  10,D
+EndStunPause
+  27,R,D
+  85
+## go either left or right both work
+
+
+MidwayChapterTime: 1:25.340(5020)
