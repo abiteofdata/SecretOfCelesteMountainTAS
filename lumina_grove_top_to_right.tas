@@ -1,0 +1,275 @@
+RecordCount: 1062
+
+console load Xaphan/0/1-AncientRuins
+   1
+console reset_campaign
+
+Set,XaphanModuleSettings.AutoSkipCutscenes,true
+Invoke,XaphanModule.ModSaveData.SavedFlags.Add,Xaphan/0_Upgrade_DashBoots
+Invoke,XaphanModule.ModSaveData.SavedFlags.Add,Xaphan/0_Can_Open_Map
+Invoke,XaphanModule.ModSaveData.SavedFlags.Add,Xaphan/0_Upgrade_PowerGrip
+Invoke,XaphanModule.ModSaveData.SavedFlags.Add,Xaphan/0_Upgrade_ClimbingKit
+Invoke,XaphanModule.ModSaveData.SavedFlags.Add,Xaphan/0_Upgrade_SpaceJump
+Invoke,XaphanModule.ModSaveData.SavedFlags.Add,Xaphan/0_Upgrade_Bombs
+
+console load Xaphan/0/3-ExoticUndergrowth L-16
+   1
+
+#Start
+ 160
+
+#lvl_L-16
+   1,R,J
+  12,R,D,X
+   1,R,J
+   1
+   2,R
+  12,R,J
+   7,R,D,X
+   1,R,J,G
+   1,R
+   1
+   1,R
+   7
+  85
+
+#lvl_L-15
+   1
+   1,R,D,J
+   1,J
+  10,R,J
+   5,R
+   1,R,K
+   1,R
+   2,R,J
+   5,R
+   2,R,K
+   1,R
+  15,R,Z
+   9
+   5,R
+   4,R,D
+   8,L,D
+  14,L,J
+   6,J
+  20,K
+  15,R,U,X
+  21,R
+  23,R,J
+  10,R
+  22,R,D
+   7
+  11,R
+  12,R,J
+  26,R
+  12,R,J
+   1,R
+  15,R,D,X
+   4,R
+   4,R,D
+   1,R
+  14,R,Z
+  20,R,J
+  13,R
+   9,R
+   3,J
+   2
+  20,R
+  18,R,U,X
+   7,R,J
+   6,R
+   4,R,K
+   6,R
+   1,R,J,G
+   8,R,K,G
+   1,K
+   3,R,K
+   5,R
+   2,R,K
+   9,R
+   1
+   1,R
+   1
+   1,R
+   9,D
+   1,R
+  15,R,D,X
+   3,R
+   4,R,J
+   5,R
+   4,R,K
+   4,R,Z
+   1,R,J
+   3,R
+   1,R,J
+   1,R
+  85
+
+#lvl_L-W0
+   6,R
+   7,R,J
+   1,R
+  15,R,D,X
+   1,R,D,J
+   8,R
+   1,R,J
+   1,R
+  14,R,U,X
+   1,R,J,G
+   5,R
+  85
+
+#lvl_L-13
+   1,R
+   1,R,K
+   6,R,J
+   5,R
+   2,R,K
+   4,R
+  15,D,X
+   7,R,D
+  10,L,D
+  15,L,D,X
+  34,L,D
+   4,L
+   6,L,Z
+   1,L,J
+   3,L
+   1,L,J
+   1,L
+  85
+
+#lvl_L-12
+   3,L
+  15,L,D,X
+   8,L,J
+  12,L
+  11,L,J
+   5,L
+   1,L,K
+   1,L
+   8,L,J
+   1,L,K,G
+   6,L
+  85
+
+#lvl_L-08
+   6,L
+   1,L,D
+   2,L
+   1,L,J
+   7,L
+   1,L,J
+  18,L,U,X
+  13,L,Z
+   1,L,J
+   5,L
+  10
+  20,D
+   8,R,D
+   5,R,Z
+   1,R,J
+  47,R,D
+  20
+   6,R
+   9,R,D
+   6,L,D
+  10,L
+   1,L,G
+   1,L,J,G
+   4,L
+   8
+   1,R,G
+  10,L,J,G
+  18,L
+  10,L,D
+  19,R,D
+  15,R,Z
+   1,R,J
+   7,R
+  12,L
+  10,L,D,X
+  16,L,J
+  10,R,U,Z
+   7,L
+   1
+   1,L,J
+   5,J
+  13,L,U,X
+   2,L
+   8,L,Z
+   1,L,J
+  15,L
+  15,D,X
+   5,L,D
+   7,D
+   7,R,D
+   3,D
+   1,R,D
+   7,D
+  85
+
+#lvl_L-10
+  11,D
+  18,R,D
+   1,R
+   1,R,D
+   2,R
+   1,R,D
+   1,R
+  12,R,J
+   2,R
+  15,R,U,Z
+   9,R
+   4
+  12,J
+   4,K
+   3
+   1,L
+   1
+   1,L
+   1
+   5,L
+   6,R
+  13,R,D
+  13,R,X
+   5,R
+  15,R,U,Z
+  16,R
+  11,R,J
+   5,R
+   3,R,K
+  14,R
+   7,R,D
+   8,D
+   5,R,D
+  14,R,Z
+   7,R,J
+   1,R
+   4,R,K
+   1,R
+   4,R,K
+  12,R
+   2
+   2,R,J
+   3,R
+  10,R,Z
+   3,R,J
+   3,R
+   8,R,K,G
+  85
+
+#lvl_L-11
+   4,R,K,G
+   3,R
+  14,R,Z
+  20,R,J
+   2,J
+   6
+   1,N
+ 174
+MidwayChapterTime: 0:40.613(2389)
+
+# why do we end up here for 3 frames
+#lvl_V-00
+   3
