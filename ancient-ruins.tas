@@ -1,4 +1,4 @@
-RecordCount: 6541
+RecordCount: 6546
 
 console load Xaphan/0/1-AncientRuins
    1
@@ -317,6 +317,7 @@ console load Xaphan/0/1-AncientRuins
   15,L,U,X
    9,L
    4,L,D,X
+# Wallkick
   59
   31,O
    6,L,D,X
@@ -326,8 +327,10 @@ console load Xaphan/0/1-AncientRuins
   10,R,J
   13,U,X
    9,R,J
-  15,R
-   4,R,Z
+  12,R
+   1,R,J
+   2,R
+   5,R,Z
    4,R,J
   85
 
@@ -1321,7 +1324,7 @@ console load Xaphan/0/1-AncientRuins
 
 # ***
 # this is where the inital post measured time
-MidwayChapterTime: 3:09.703(11159)
+MidwayChapterTime: 3:09.720(11160)
 
 #lvl_B-45
   11,R
