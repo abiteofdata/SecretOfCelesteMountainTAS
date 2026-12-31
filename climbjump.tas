@@ -1,4 +1,4 @@
-RecordCount: 1131
+RecordCount: 1625
 
 console load Xaphan/0/2-ForgottenAbyss
    1
@@ -21,72 +21,73 @@ console load Xaphan/0/2-ForgottenAbyss
   12,R,J
    2,R
   12,R,X
-   2,R,J
-   1
+   3,R,J
    5,R,Z
    2,R,J
-   2,R
-   1,R,J
+   3,R
   88
 
 #lvl_G-02
    1,R
-   5,D
-  11,R,D
-   1,D
-  15,R,D
-  23,R,D,X
-  15,R,Z
-  47,D
-   7,L,D
-   1,D
-   1,L,D
-   1,D
-  15,L,U,X
-   9,L
-   4
-   7,R,J
-  15,L,D,C
-   3
-   3,L
-  15,L,Z
+  13,R,D
   15,D
+   7,R,D
+   3,D
+   2
+   1,J
+  19,R,D
+  15,R,Z
+  10,R,D
+  25,L,D
+   7,L
+  15,L,X
+   4
+  18,L
+   1,L,D
+  15,L,Z
+   2,L,D
+  13,D
   14,L,D
-  17,D
+  18,D
 # didn't time going around
 StunPause
   16,D
 EndStunPause
-   4,D
+   3,D
   32,R,D
   85
 
 #lvl_G-04
-  10,R,D
-  24,R,Z
-  25,R,X
-  15,R,C
-  22,D
-   6,L,D
-  38,R,D
-   2
-  15,R,D,X
+  11,R,D
+   4,R
+   2,R,J
+  15,R,Z
+  20,R,D
+  15,R,U,X
+  33,R,D
+   5,L,D,X
+   5,R,J
+   1,R
+   4,R,J
    3,R
+   1,R,J
+  27,R
   15,U,X
-   1,L
-   2
    1,R
-  15,R,J
-   1,R
-  29,R,X
+  17,R,J
+  28,R,X
   39,R,C
    2,G
-  13,L
+
+  10,L
+   1
+   2,L
   16,R
   15,R,Z
-  22,R,C
-  18,U,X
-  34,R,U,C
+  22,R,X
+  18,U,C
+   9,R
+  20,R,C
   25,D,X
   23,R,C
    4,R,Z
@@ -142,9 +143,9 @@ EndStunPause
   39,R,C
    2,G
   18,L,U,X
-  17
+  16
   15,L,D,C
-  18,L,X
+  19,L,X
   75,R,C
    7
   15,U,X
@@ -178,25 +179,28 @@ EndStunPause
    4,J
    2
   15,U,X
-  27,R,C
-   2,G
-   4,L
-  18,R,D
-  14,R,D,X
-   9,R,J
-  12,R
-  14,R,U,Z
-   4,R,J
-  12,R,K
-   5,R
-   4,R,J
-   1,R
+
+  15,R,C
+  22,R,D,X
+   5,D
+   1,R,D
+
+
+  14,R,Z
    3,R,J
    4,R
+   1
+   3,R
+  14,R,U,Z
+   4,K
+  12,R,J
+   5,R
+   3,R,J
+   2,R
+   2,R,J
+   4,R
   15,R,Z
-  11,R,D
-   1,D
-  10,R,D
+  22,R,D
    5,R,X
   85
 
@@ -437,4 +441,4 @@ EndStunPause
 ## go either left or right both work
 
 
-MidwayChapterTime: 1:23.640(4920)
+MidwayChapterTime: 1:22.518(4854)
