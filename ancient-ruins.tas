@@ -1,4 +1,4 @@
-RecordCount: 6546
+RecordCount: 6604
 
 console load Xaphan/0/1-AncientRuins
    1
@@ -15,24 +15,25 @@ console load Xaphan/0/1-AncientRuins
    1
 
 #Start
- 171
+ 161
 
 #lvl_B-00
-   6,R,Z
+   1,L,J
+  10,R,D,X
    1,R,J
-   7,R
-   1,R,J
-  11,R,D,X
+   4,R
+  14,R,D,X
    9,R,J
    9,R,D,X
   85
 
 #lvl_B-01
    5,R,D,X
-   8,R,J
-  11,R,D,X
-  10,R,J
-   1,R
+   7,R,J
+  12,R,D,X
+   1,R,J
+   1,J
+   9,R,J
   33,R,U,X
   15,U,C
    4,R
@@ -1324,7 +1325,7 @@ console load Xaphan/0/1-AncientRuins
 
 # ***
 # this is where the inital post measured time
-MidwayChapterTime: 3:09.720(11160)
+MidwayChapterTime: 3:09.618(11154)
 
 #lvl_B-45
   11,R
@@ -1387,5 +1388,4 @@ MidwayChapterTime: 3:09.720(11160)
    3
    1,N
   99
-
-MidwayChapterTime: 3:09.703(11159)
+MidwayChapterTime: 3:18.135(11655)
