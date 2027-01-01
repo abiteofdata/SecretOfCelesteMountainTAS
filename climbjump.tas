@@ -1,4 +1,4 @@
-RecordCount: 1625
+RecordCount: 1755
 
 console load Xaphan/0/2-ForgottenAbyss
    1
@@ -15,11 +15,16 @@ console load Xaphan/0/2-ForgottenAbyss
    1
 
 #Start
- 157
+ 156
+
+#lvl_G-00
    1,R,J
   11,R,D,X
   12,R,J
    2,R
+#Spinner cycle [G-02]
+   1
+#
   12,R,X
    3,R,J
    5,R,Z
@@ -78,7 +83,6 @@ EndStunPause
   28,R,X
   39,R,C
    2,G
-
   10,L
    1
    2,L
@@ -179,13 +183,10 @@ EndStunPause
    4,J
    2
   15,U,X
-
   15,R,C
   22,R,D,X
    5,D
    1,R,D
-
-
   14,R,Z
    3,R,J
    4,R
@@ -347,7 +348,6 @@ EndStunPause
    8,L
    9,U,X
   32,L,C
-
    1
   15,D,X
    1,D
@@ -425,11 +425,14 @@ EndStunPause
   15,D
    7,L,D
    1,D
-  10,L
+   4,L,D
+   5,D
+  15,L,X
+  14,R
+   8,R,D
 StunPause
-   2,L
-  18,L,D
-  12,D
+   7,R,D
+  13,D
 EndStunPause
   13,R,D
    2,D
@@ -441,4 +444,4 @@ EndStunPause
 ## go either left or right both work
 
 
-MidwayChapterTime: 1:22.518(4854)
+MidwayChapterTime: 1:21.753(4809)
