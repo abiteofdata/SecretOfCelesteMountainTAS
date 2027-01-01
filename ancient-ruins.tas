@@ -1,4 +1,4 @@
-RecordCount: 6604
+RecordCount: 6608
 
 console load Xaphan/0/1-AncientRuins
    1
@@ -9,13 +9,12 @@ Set, XaphanModuleSettings.AutoSkipCutscenes, true
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Upgrade_DashBoots
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Can_Open_Map
 Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Chapter_0_Complete
-#Invoke, XaphanModule.ModSaveData.SavedFlags.Add, Xaphan/0_Upgrade_PowerGrip
 
 console load Xaphan/0/1-AncientRuins
    1
 
 #Start
- 161
+ 160
 
 #lvl_B-00
    1,L,J
@@ -1323,10 +1322,6 @@ console load Xaphan/0/1-AncientRuins
    7,J
   85
 
-# ***
-# this is where the inital post measured time
-MidwayChapterTime: 3:09.618(11154)
-
 #lvl_B-45
   11,R
   10,R,D,X
@@ -1387,5 +1382,8 @@ MidwayChapterTime: 3:09.618(11154)
    6,R
    3
    1,N
-  99
-MidwayChapterTime: 3:18.135(11655)
+  32
+
+MidwayChapterTime: 3:16.979(11587)
+# first frame of movement
+  67
